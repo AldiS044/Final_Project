@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A0176101-0327-C1AA-0E7D-C63FE3829F59" name="feedback_ketua">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>CE74D235-3A35-54BB-464F-725CC1098932</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_feedback" id="4F22F8BE-82F9-0FE0-0998-99FCE4AE1083">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>1A5DFB7E-7A66-260C-EAAD-D005D82DDD14</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="isi_feedback" id="47DBCD80-0BEA-C717-9700-38AD19CEDAA1">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>332FAAA9-EE18-F9CD-7827-2480539C5374</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tanggal_feedback" id="521ED391-0448-7BBE-6918-2731676B6AFC">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>02B37FA4-77E6-5219-D439-490AC6B7ED40</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="log_kerja_id_log" id="046939B2-8EB1-38FA-44D3-FFC78E006718">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>1E7481AD-5A78-41EE-D6D2-3A84BABEF679</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C02D6C5-8511-7F50-FB55-CE9C3CCF1855" referredColumn="90D8266D-922E-89F8-5FC6-D6028F33F7E9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="253560D4-8566-B353-7983-07D96B0EA9EE" name="feedback_ketua_PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>D10480B8-860C-DF1F-E0A9-E9C22ED42737</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4F22F8BE-82F9-0FE0-0998-99FCE4AE1083"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6534538D-1B73-7706-C250-12D6353AF0E6" name="feedback_ketua_log_kerja_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>7CB8B0B2-6EE7-DCCF-95D5-8145A6436B52</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="046939B2-8EB1-38FA-44D3-FFC78E006718"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

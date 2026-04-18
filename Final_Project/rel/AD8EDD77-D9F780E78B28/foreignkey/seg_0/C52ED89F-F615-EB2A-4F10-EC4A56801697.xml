@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C52ED89F-F615-EB2A-4F10-EC4A56801697" containerWithKeyObject="A74E0E20-90E9-1EDA-C09E-382F9E6C3652" localFKIndex="3D054632-657E-4BD7-9A75-6E9DDC14478B" name="anggota_proyek_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>5D42AF71-4A8B-FF18-8DA2-0CDA50835DFA</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<referredTableLongName>proyek</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>93EED06A-211F-2159-E2F9-33C145525ECD</referredTableID>
+<keyObject>A8D8C06E-7F9B-9A31-620B-EA63E93CABF0</keyObject>
+<referredKeyID>A8D8C06E-7F9B-9A31-620B-EA63E93CABF0</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_proyek</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

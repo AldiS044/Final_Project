@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6FD53DDE-4376-AD2D-49EB-8DE17CD011FE" name="proyek">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 11:51:53 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id proyek" id="C74201E4-68A2-56F5-BAF5-CF37AD2A6DCB">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 11:52:16 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama proyek" id="250F9F3A-60A9-B7AC-5F68-EA3D903D43CD">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 11:53:11 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="deskripsi" id="A5035D7E-0F3D-2480-E3E7-0A79AD7A7FED">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 11:55:04 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal mulai" id="61F1A0D7-17F6-68BE-BB9B-193C7BA9DFAC">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 11:55:55 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dosen pengampu id dosen" id="1D8D1356-A774-C906-612F-FAE26888CA5E">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:40:56 UTC</createdTime>
+<generatorID>6FD91E3C-1F53-2167-B3A5-E51F0EA510FF</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<referedAttribute>68FB469C-3FE2-6530-EA45-EE1AA612C3D8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4E920AAF-8890-76E6-97A3-9D1191E9D368" name="proyek PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 11:52:33 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C74201E4-68A2-56F5-BAF5-CF37AD2A6DCB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A3AE5061-DEBF-A6A4-2176-977B763B5AFD" name="sanksi">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:25:18 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id sanksi" id="4219C85A-F75C-F878-2D0A-7098EDA30A12">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:25:25 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="jenis pelanggaran" id="92899F92-60D1-CBF4-0C91-83CFB9090002">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:26:05 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="poin minus" id="BC8034F2-1BF4-7210-A8FF-187518B3CCD9">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:26:43 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal kejadian" id="517A7135-D01D-1AEB-449D-D92C2B00204E">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:27:12 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="anggota id anggota" id="415BC93A-18BC-1830-C59A-4079C514149E">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 15:24:38 UTC</createdTime>
+<generatorID>6B868DCB-E9FB-2443-8FDC-4CDD0BA923A0</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<referedAttribute>033545F5-4999-F848-1333-A7757A5B45C0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A3E6BDB8-62BD-15E0-38F1-2400B3D2EBBD" name="sanksi PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:25:38 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4219C85A-F75C-F878-2D0A-7098EDA30A12</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

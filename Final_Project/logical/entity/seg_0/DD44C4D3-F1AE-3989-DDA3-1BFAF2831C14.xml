@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DD44C4D3-F1AE-3989-DDA3-1BFAF2831C14" name="anggota">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 06:59:18 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id anggota" id="033545F5-4999-F848-1333-A7757A5B45C0">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 06:59:42 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nim" id="87DE8749-00A7-7742-E52F-409C5E3BB952">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:05:06 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama mhs" id="498F27C6-8C43-715E-A8B0-B2C8C25D1444">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:06:45 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="7DA5981A-B816-44BB-9E7E-0A01BCE63290">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:10:57 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="peran" id="AB2222BB-B7DF-290B-C045-F7CB573BB922">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:12:02 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="skor kontribusi" id="FB1F2E14-3F86-3909-490D-542CD792C485">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:13:06 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="proyek id proyek" id="80FC1FC3-A771-D7F6-4E31-59492BE0D63F">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:49:28 UTC</createdTime>
+<generatorID>5D42AF71-4A8B-FF18-8DA2-0CDA50835DFA</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<referedAttribute>C74201E4-68A2-56F5-BAF5-CF37AD2A6DCB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FA40B42A-2A0F-0DD3-B2FA-252FE5558612" name="anggota PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 07:00:36 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>033545F5-4999-F848-1333-A7757A5B45C0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C9C0E5D0-35DF-4E65-DA11-FD90C9924B7D" name="notifikasi">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:09:28 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id notif" id="388D01D4-5EF1-2B91-16F6-5FCF38AE8378">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:09:35 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pesan" id="6F15BA63-37F4-7DB8-D4DE-2807C75C080C">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:10:18 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status baca" id="B9255FA5-A42D-50C7-11D0-EFC21B52D528">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:11:03 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="anggota id anggota" id="E78FF867-E7FE-CAD3-0CD5-D77AA16B0154">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:01:18 UTC</createdTime>
+<generatorID>30D10B01-B7B5-8D37-B63F-BD0B8527DC79</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<referedAttribute>033545F5-4999-F848-1333-A7757A5B45C0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0EBA1474-4967-0BA2-906B-7EA4BEE3A662" name="notifikasi PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:09:50 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>388D01D4-5EF1-2B91-16F6-5FCF38AE8378</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

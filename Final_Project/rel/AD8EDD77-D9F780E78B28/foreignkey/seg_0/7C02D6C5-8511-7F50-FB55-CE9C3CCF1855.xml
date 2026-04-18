@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7C02D6C5-8511-7F50-FB55-CE9C3CCF1855" containerWithKeyObject="A0176101-0327-C1AA-0E7D-C63FE3829F59" localFKIndex="6534538D-1B73-7706-C250-12D6353AF0E6" name="feedback_ketua_log_kerja_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>7CB8B0B2-6EE7-DCCF-95D5-8145A6436B52</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<referredTableLongName>log_kerja</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1A236AEB-37A8-820F-4734-7FAA10414A4D</referredTableID>
+<keyObject>5C6D502E-E1F9-0FDF-62CC-4ADE64E91D4F</keyObject>
+<referredKeyID>5C6D502E-E1F9-0FDF-62CC-4ADE64E91D4F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_log</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

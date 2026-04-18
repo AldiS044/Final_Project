@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="sanksi_anggota_FK" directorySegmentName="seg_0" id="6B868DCB-E9FB-2443-8FDC-4CDD0BA923A0">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 15:24:38 UTC</createdTime>
+<generatorID>A4A68E86-A3F8-C2BD-D522-44DFA1734C64</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<sourcePk>FA40B42A-2A0F-0DD3-B2FA-252FE5558612</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>DD44C4D3-F1AE-3989-DDA3-1BFAF2831C14</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A3AE5061-DEBF-A6A4-2176-977B763B5AFD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

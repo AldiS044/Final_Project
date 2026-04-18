@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="tugas kategori tugas FK" directorySegmentName="seg_0" id="DED2AC8E-4A68-419F-0E4A-02A82386FB09">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:53:09 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<sourcePk>12F4CD2E-53ED-7962-3FAA-AB32626B9164</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A92CF186-927B-C89B-A277-687FFE278B73</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>88D419E4-0A9E-D3AA-ADAD-E7700A02F3DD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

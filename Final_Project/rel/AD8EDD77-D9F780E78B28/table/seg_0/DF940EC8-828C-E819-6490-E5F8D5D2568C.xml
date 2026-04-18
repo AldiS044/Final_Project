@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DF940EC8-828C-E819-6490-E5F8D5D2568C" name="lampiran_log">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>60E71921-3470-AECD-E101-A732082466E5</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_lampiran" id="E230D269-25E8-258D-85CF-15B4666923BA">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>5B73E8B8-7C09-F5FB-A052-92F8950A49BB</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="url_lampiran" id="BE093D49-7DF0-DE1E-D570-57F0286E9219">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>57FFD3BF-71DB-6E05-E71A-78BEE2906F82</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_file" id="148EF5F1-9079-4492-F6DF-8C5E3A853804">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>DFB07A74-3C57-6AA0-B174-BB9D2366F89E</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="log_kerja_id_log" id="22696040-7D62-2340-4F0B-9F6179B28C64">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>90CF827D-5BE9-5966-1FD2-7951E571089D</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="27B54DA2-678F-099E-B55B-93312C1071DA" referredColumn="90D8266D-922E-89F8-5FC6-D6028F33F7E9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F3E2A788-D63B-4CA0-5140-F7D9407C59F1" name="lampiran_log_PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>5EB04CE1-7803-3E1D-419D-42F379023BD2</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E230D269-25E8-258D-85CF-15B4666923BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="452EF374-7875-67CE-BFCD-EE3A499C3A14" name="lampiran_log_log_kerja_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>7F250DFC-2776-D5D9-8D7B-6230FAFB5376</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="22696040-7D62-2340-4F0B-9F6179B28C64"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

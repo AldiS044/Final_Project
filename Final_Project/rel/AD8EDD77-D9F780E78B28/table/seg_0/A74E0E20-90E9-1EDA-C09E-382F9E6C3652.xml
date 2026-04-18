@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A74E0E20-90E9-1EDA-C09E-382F9E6C3652" name="anggota">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>DD44C4D3-F1AE-3989-DDA3-1BFAF2831C14</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_anggota" id="EAC83FB4-03C8-9407-5962-F13205E0829D">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>033545F5-4999-F848-1333-A7757A5B45C0</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nim" id="2E14A98C-341A-BE35-AE8D-0CB8D0D71FDC">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>87DE8749-00A7-7742-E52F-409C5E3BB952</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_mhs" id="59C9CD7D-4DD2-2D1D-25AE-D95F18E13437">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>498F27C6-8C43-715E-A8B0-B2C8C25D1444</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="D5B5BC7A-F65E-7B61-454F-C9DAC17EBFA5">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>7DA5981A-B816-44BB-9E7E-0A01BCE63290</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="peran" id="7A371313-389A-0E1B-B79B-49CCF9A0B5F6">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>AB2222BB-B7DF-290B-C045-F7CB573BB922</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="skor_kontribusi" id="BB64EECC-F039-DE00-0176-C41538FB78E5">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>FB1F2E14-3F86-3909-490D-542CD792C485</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="proyek_id_proyek" id="03A97E4A-FBFB-5AF8-DC8B-74386FF9D90A">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>80FC1FC3-A771-D7F6-4E31-59492BE0D63F</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C52ED89F-F615-EB2A-4F10-EC4A56801697" referredColumn="0BC00745-55BF-F736-2EED-A3BC2D0C4B3E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2B404AA6-9488-6C87-E5E0-951E457F3795" name="anggota_PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>FA40B42A-2A0F-0DD3-B2FA-252FE5558612</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EAC83FB4-03C8-9407-5962-F13205E0829D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3D054632-657E-4BD7-9A75-6E9DDC14478B" name="anggota_proyek_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>5D42AF71-4A8B-FF18-8DA2-0CDA50835DFA</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03A97E4A-FBFB-5AF8-DC8B-74386FF9D90A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

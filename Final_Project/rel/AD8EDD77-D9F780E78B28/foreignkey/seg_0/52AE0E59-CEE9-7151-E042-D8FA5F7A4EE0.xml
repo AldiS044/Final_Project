@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="52AE0E59-CEE9-7151-E042-D8FA5F7A4EE0" containerWithKeyObject="18BFB14E-C2DB-6AB2-ED69-185BE646947B" localFKIndex="51062FAA-DC46-8116-539B-5A7507D2ED8D" name="tugas_kategori_tugas_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>DED2AC8E-4A68-419F-0E4A-02A82386FB09</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<referredTableLongName>kategori_tugas</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8022C8C5-94B3-1D5C-3F80-E559E9D9F6FF</referredTableID>
+<keyObject>3C9F5FD8-9CF3-6B75-19D8-0D867B9BBD1D</keyObject>
+<referredKeyID>3C9F5FD8-9CF3-6B75-19D8-0D867B9BBD1D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_kategori</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

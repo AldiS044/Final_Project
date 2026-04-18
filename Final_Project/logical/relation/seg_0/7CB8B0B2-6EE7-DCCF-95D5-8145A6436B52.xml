@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="feedback ketua log kerja FK" directorySegmentName="seg_0" id="7CB8B0B2-6EE7-DCCF-95D5-8145A6436B52">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:59:30 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<sourcePk>B1A79304-02A0-2AF9-7D5E-C6E35E75A4F8</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3C57598E-C570-176B-1666-EEA8F400A34B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>CE74D235-3A35-54BB-464F-725CC1098932</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

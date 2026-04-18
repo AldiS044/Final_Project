@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D523AAB2-06FC-C791-B6B1-E1E32E429FAE" containerWithKeyObject="1A236AEB-37A8-820F-4734-7FAA10414A4D" localFKIndex="E471C65C-E7D2-4901-4EBD-FB969DC7D765" name="log_kerja_tugas_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:10 UTC</createdTime>
+<generatorID>FEC10B09-C844-6346-894C-1821C72A749E</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<referredTableLongName>tugas</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>18BFB14E-C2DB-6AB2-ED69-185BE646947B</referredTableID>
+<keyObject>A701B8DC-EA23-169B-8CFA-88F84EDCF48F</keyObject>
+<referredKeyID>A701B8DC-EA23-169B-8CFA-88F84EDCF48F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_tugas</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

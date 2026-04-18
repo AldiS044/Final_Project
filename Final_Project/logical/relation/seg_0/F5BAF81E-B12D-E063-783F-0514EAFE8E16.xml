@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="log_kerja_tugas_FK" directorySegmentName="seg_0" id="F5BAF81E-B12D-E063-783F-0514EAFE8E16">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 15:24:38 UTC</createdTime>
+<generatorID>D523AAB2-06FC-C791-B6B1-E1E32E429FAE</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<sourcePk>E41EED3D-1CB5-4C79-2209-38692EE0BA00</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>88D419E4-0A9E-D3AA-ADAD-E7700A02F3DD</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>3C57598E-C570-176B-1666-EEA8F400A34B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

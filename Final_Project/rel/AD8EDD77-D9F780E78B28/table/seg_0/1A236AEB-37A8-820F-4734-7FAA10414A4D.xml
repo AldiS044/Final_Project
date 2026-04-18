@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1A236AEB-37A8-820F-4734-7FAA10414A4D" name="log_kerja">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>3C57598E-C570-176B-1666-EEA8F400A34B</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_log" id="90D8266D-922E-89F8-5FC6-D6028F33F7E9">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>86E8E969-9F7F-EA3C-0E4D-63592E24C50F</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tanggal_progres" id="22852A40-73B2-B2D1-4CA2-B2672449BBD0">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>870048CF-7EEA-771D-DBDB-C43F3D641837</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="durasi_jam" id="7627A018-6685-8F03-CE14-B32548744C5C">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>36C9DB27-4D47-EB5A-00DD-6E2ADC11B2CB</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="catatan_progres" id="601BA574-8971-1614-C0D0-FD71B723A7AB">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>CBC1561B-3FA3-9172-38E6-0190D4C54242</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="anggota_id_anggota" id="768B3D26-D432-28D6-78B0-13065C3AC9D1">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 15:28:01 UTC</createdTime>
+<generatorID>20736BAF-9332-8727-3148-D79E9BE5A738</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CB1AEBDC-A843-F388-218B-6FD128102334" referredColumn="EAC83FB4-03C8-9407-5962-F13205E0829D"/>
+</associations>
+</Column>
+<Column name="tugas_id_tugas" id="B8E4D187-DBAC-7222-6855-53A9B915B4EF">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 15:28:01 UTC</createdTime>
+<generatorID>B18B2F29-1F27-6A12-AD71-6A0044F557AE</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D523AAB2-06FC-C791-B6B1-E1E32E429FAE" referredColumn="CFD3CA3F-DB61-DBA9-0051-D8AC088FE1BE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5C6D502E-E1F9-0FDF-62CC-4ADE64E91D4F" name="log_kerja_PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>B1A79304-02A0-2AF9-7D5E-C6E35E75A4F8</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="90D8266D-922E-89F8-5FC6-D6028F33F7E9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="790A7F72-0BBC-0643-420D-B3FCC852AB4B" name="log_kerja_anggota_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:10 UTC</createdTime>
+<generatorID>6D44FD1B-1200-C81D-7EBE-6537777214D2</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="768B3D26-D432-28D6-78B0-13065C3AC9D1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E471C65C-E7D2-4901-4EBD-FB969DC7D765" name="log_kerja_tugas_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:10 UTC</createdTime>
+<generatorID>FEC10B09-C844-6346-894C-1821C72A749E</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B8E4D187-DBAC-7222-6855-53A9B915B4EF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

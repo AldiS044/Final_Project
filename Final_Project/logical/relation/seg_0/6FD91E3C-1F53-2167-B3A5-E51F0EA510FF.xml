@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="proyek dosen pengampu FK" directorySegmentName="seg_0" id="6FD91E3C-1F53-2167-B3A5-E51F0EA510FF">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 12:40:56 UTC</createdTime>
+<ownerDesignName>Final_Project</ownerDesignName>
+<engineerTo>
+<item key="AD8EDD77-F40F-19EE-4010-D9F780E78B28" value="true"/>
+</engineerTo>
+<sourcePk>1D317529-A20B-D2E9-A674-E73F67A61CDA</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6FBB8189-893A-7F77-2DE1-21333FD1E196</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6FD53DDE-4376-AD2D-49EB-8DE17CD011FE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

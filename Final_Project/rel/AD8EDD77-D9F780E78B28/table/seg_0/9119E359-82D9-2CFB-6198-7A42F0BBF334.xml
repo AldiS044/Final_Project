@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9119E359-82D9-2CFB-6198-7A42F0BBF334" name="sanksi">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>A3AE5061-DEBF-A6A4-2176-977B763B5AFD</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_sanksi" id="364E2B32-A518-3478-A80C-E698B0C2CC1C">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>4219C85A-F75C-F878-2D0A-7098EDA30A12</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="jenis_pelanggaran" id="E93220FA-A3BF-82E4-E8F0-ED65AE1ABC1C">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>92899F92-60D1-CBF4-0C91-83CFB9090002</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="poin_minus" id="2DBEF786-C610-4AAD-B90C-69AC5A463A86">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>BC8034F2-1BF4-7210-A8FF-187518B3CCD9</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tanggal_kejadian" id="60EEAA9A-DFC0-068C-B6AC-045CA8AAB274">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>517A7135-D01D-1AEB-449D-D92C2B00204E</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="anggota_id_anggota" id="0981F9E5-9A0C-610C-5B11-AB1C20230555">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>ACA2B553-CE1F-6C82-F5EE-15DA5B4A3835</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A4A68E86-A3F8-C2BD-D522-44DFA1734C64" referredColumn="EAC83FB4-03C8-9407-5962-F13205E0829D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BC16C842-E844-A9B0-1223-827D459B90D9" name="sanksi_PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>A3E6BDB8-62BD-15E0-38F1-2400B3D2EBBD</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="364E2B32-A518-3478-A80C-E698B0C2CC1C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A912FA3C-2318-02B0-B296-1DE15CD3D07D" name="sanksi_anggota_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:10 UTC</createdTime>
+<generatorID>47FA17E6-231A-B95F-964E-3B1681BA79FD</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0981F9E5-9A0C-610C-5B11-AB1C20230555"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

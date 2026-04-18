@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="18BFB14E-C2DB-6AB2-ED69-185BE646947B" name="tugas">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>88D419E4-0A9E-D3AA-ADAD-E7700A02F3DD</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_tugas" id="CFD3CA3F-DB61-DBA9-0051-D8AC088FE1BE">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>08E96637-3B96-EF8C-847B-D45B15D1FFDE</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_tugas" id="5AD6ED49-0025-7B08-9F6F-8851B95AEAF0">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>50205D9C-235D-1040-92CB-2CA12A4EA7E8</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="deskripsi_tugas" id="24EB6062-F031-80D0-55EB-40D1634F9B6E">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>9288C2A8-E4CC-8957-D104-C5D31830D36C</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="deadline" id="14ACE168-1BE8-B157-50B9-3AE5A0FCF1DE">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>41C8E540-88BD-E6C4-3FBF-95668B246A12</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status_tugas" id="7D57789C-FFFC-5291-2937-3B3AFA3271B5">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>F8A84DD5-0DCE-8D90-921A-CC1B4E010504</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="proyek_id_proyek" id="FE427A2C-0034-11B3-CDC9-B2F11DBAF65A">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>DEC9A2EB-9241-56B9-0624-3A7EB2FDA65D</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="372E9577-7B49-7129-0524-8CDFD002DBFC" referredColumn="0BC00745-55BF-F736-2EED-A3BC2D0C4B3E"/>
+</associations>
+</Column>
+<Column name="kategori_tugas_id_kategori" id="77E6678B-AEEE-8AE5-5245-CC328989326C">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>22753AE2-7F05-32D6-4EEA-A58FCA060CCF</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="52AE0E59-CEE9-7151-E042-D8FA5F7A4EE0" referredColumn="B87A5293-8C50-206B-06A2-C67921CDD19E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A701B8DC-EA23-169B-8CFA-88F84EDCF48F" name="tugas_PK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-03-02 08:00:09 UTC</createdTime>
+<generatorID>E41EED3D-1CB5-4C79-2209-38692EE0BA00</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CFD3CA3F-DB61-DBA9-0051-D8AC088FE1BE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F8B4EAF7-C808-4850-4F52-34BFE3920D95" name="tugas_proyek_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>A55374FB-5E2B-3C6D-3BD6-1B86B50389AB</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FE427A2C-0034-11B3-CDC9-B2F11DBAF65A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="51062FAA-DC46-8116-539B-5A7507D2ED8D" name="tugas_kategori_tugas_FK">
+<createdBy>WINDOWS 11</createdBy>
+<createdTime>2026-04-11 13:02:10 UTC</createdTime>
+<generatorID>DED2AC8E-4A68-419F-0E4A-02A82386FB09</generatorID>
+<ownerDesignName>Final_Project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="77E6678B-AEEE-8AE5-5245-CC328989326C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
